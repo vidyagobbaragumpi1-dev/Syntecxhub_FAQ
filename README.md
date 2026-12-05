@@ -78,6 +78,7 @@ They help users find answers independently and reduce the need to contact suppor
 ## 👩‍💻 Author
 
 **Vidya Gobbaragumpi**
+https://vidyagobbaragumpi1-dev.github.io/Syntecxhub_FAQ/
 
 Frontend Development Internship — Syntecxhub
 
